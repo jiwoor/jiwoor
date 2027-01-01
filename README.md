@@ -1,4 +1,6 @@
-## Hi there 👋
+## Welcome to jiwoor's GitHub
+
+![](https://komarev.com/ghpvc/?username=jiwoor&color=orange)
 
 <!--
 **jiwoor/jiwoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
